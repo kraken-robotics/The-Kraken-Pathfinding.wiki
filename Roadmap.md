@@ -3,6 +3,11 @@
 Here is the current roadmap of Kraken.
 Please note that this roadmap is only informative and isn't a promise. Depending on Kraken evolution, I may change the tasks priority or even give up some enhancements if their benefit-cost ratio isn't favourable after examination.
 
+## Planned features
+
+- allow orientation piecewise continuity to exploit the full potential of vehicle capable of rotating on themselves.
+- allow a constraint on the arrival orientation
+
 Intermediary versions may be added if new ideas come up.
 
 ## v1.0
