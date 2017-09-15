@@ -6,7 +6,8 @@ Please note that this roadmap is only informative and isn't a promise. Depending
 ## Planned features
 
 - allow orientation piecewise continuity to exploit the full potential of vehicle capable of rotating on themselves.
-- allow a constraint on the arrival orientation
+- allow a constraint on the arrival orientation.
+- adjust the speed to the curvature ; find the fastest (and not the shortest) path.
 
 Intermediary versions may be added if new ideas come up.
 
