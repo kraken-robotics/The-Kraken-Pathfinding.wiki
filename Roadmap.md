@@ -30,6 +30,3 @@ Adding way points. Using way points could help the tentacles to focus the right 
 
 ## v1.7
 Path recovery for replanning. Should make replanning faster.
-
-## v1.8
-D* using GPU ? Could make Kraken much faster, but could be a loss a development time. Can't tell yet. 
