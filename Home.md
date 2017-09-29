@@ -12,6 +12,7 @@ For the moment, a catch-all package. The most important file here is `Kraken.jav
 
 - `AStarNode.java` : a structure manipulated by A*
 - `TentacularAStar.java` : the A* itself. It is a classical A*, the tentacle part is done in `TentacleManager.java`
+- `CheminPathfindingInterface.java` and `DefaultCheminPathfinding.java` are for the moment unused.
 
 ### pfg.kraken.astar.tentacles
 
