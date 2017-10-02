@@ -2,10 +2,10 @@
 
 This function is called for `nbPoint` from 0 to 4.
 
-`(xy)Clotho = trajectoire[pointDepart + vitesse.squaredRootVitesse * (i + 1)] - trajectoire[pointDepart]`
+`xUnitary` (resp. `yUnitary`) is the x (resp. y) element of the `trajectory` array in `ClothoidesComputer.java`
 
 ```C
-void compute(int nbPoint, float xClotho, float yClotho, int tentacleSpeed, float tentacleSquaredRootSpeed, float tentacleInitialCurvature, bool tentaclePositive, bool tentacleBack, bool tentacleStop, float xRobot, float yRobot, float orientationRobot, float curvatureRobot, bool goingForwardRobot, float* xOutput, float* yOutput, float* orientationOutput, float* curvatureOutput, bool* goingForwardOutput)
+void compute(int nbPoint, float[] xUnitary, float[] yUnitary, int tentacleSpeed, float tentacleSquaredRootSpeed, float tentacleInitialCurvature, bool tentaclePositive, bool tentacleBack, bool tentacleStop, float xRobot, float yRobot, float orientationRobot, float curvatureRobot, bool goingForwardRobot, float* xOutput, float* yOutput, float* orientationOutput, float* curvatureOutput, bool* goingForwardOutput)
 {
   if(tentacleBack)
     orientationRobot += PI;
@@ -28,6 +28,7 @@ void compute(int nbPoint, float xClotho, float yClotho, int tentacleSpeed, float
     if(tentacleSpeed < 0)
       sDepart = -sDepart;
 
+    int pointDepart = (int) ((sDepart / 0.02) + 500 - 1 + 0.5);
     float orientationClotho = sDepart * sDepart;
     if(tentacleSpeed < 0)
       orientationClotho = -orientationClotho;
@@ -36,8 +37,8 @@ void compute(int nbPoint, float xClotho, float yClotho, int tentacleSpeed, float
     float sin = sin(base);
     sDepart += (nbPoint+1) * tentacleSquaredRootSpeed * 0.02;
 
-    xOutput = xClotho * coeff;
-    yOutput = yClotho * coeff;
+    xOutput = (xUnitary[pointDepart + vitesse.squaredRootVitesse * (nbPoint + 1)] - xUnitary[pointDepart]) * coeff;
+    yOutput = (yUnitary[pointDepart + vitesse.squaredRootVitesse * (nbPoint + 1)] - yUnitary[pointDepart]) * coeff;
     if(tentacleSpeed < 0)
       yOutput = -yOutput;
     float tmp = xOutput;
