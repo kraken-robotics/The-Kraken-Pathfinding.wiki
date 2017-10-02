@@ -1,6 +1,7 @@
 # ClothoidesComputer.java
 
 This function is called for `nbPoint` from 0 to 4.
+
 `(xy)Clotho = trajectoire[pointDepart + vitesse.squaredRootVitesse * (i + 1)] - trajectoire[pointDepart]`
 
 ```
@@ -12,13 +13,13 @@ void compute(int nbPoint, float xClotho, float yClotho, double[] unitaryTrajecto
   if(tentacleBack || tentacleStop)
     curvatureRobot = tentacleInitialCurvature;
 
-  goingForwardOutput = tentacleBack != goingForwardRobot;
+  *goingForwardOutput = tentacleBack != goingForwardRobot;
   if(tentacleSpeed == 0)
   {
     if(curvatureRobot == 0)
       getStraightTrajectory(…);
     else
-      getCircleTrajectory(…);
+      getCircleTrajectory(nbPoint, curvature, orientation, xPos, yPos, xOutput, yOutput, orientationOutput, curvatureOutput, goingForwardOutput);
   }
   else
   {
@@ -42,11 +43,45 @@ void compute(int nbPoint, float xClotho, float yClotho, double[] unitaryTrajecto
     float tmp = xOutput;
     xOutput = cos*xOutput - sin*yOutput + xRobot;
     yOutput = sin*tmp + cos*yOutput + yRobot;
-    curvatureRobot = sDepart * tentacleSquaredRootSpeed;
-    orientationRobot = sDepart * sDepart;
+    curvatureOutput = sDepart * tentacleSquaredRootSpeed;
+    orientationOutput = sDepart * sDepart;
     if(tentacleSpeed < 0)
-      orientationRobot = -orientationRobot;
-    orientationRobot += base;
+      orientationOutput = -orientationOutput;
+    orientationOutput += base;
   }  
+}
+```
+
+```
+void getCircleTrajectory(int nbPoint, float curvature, float orientation, float xPos, float yPos, float* xOutput, float* yOutput, float* orientationOutput, float* curvatureOutput, bool* goingForwardOutput)
+{
+  float radius = 1000. / curvature;
+  float xDelta = cos(orientation + PI/2) * radius;
+  float yDelta = sin(orientation + PI/2) * radius
+  float xCenter = xPos + xDelta;
+  float yCenter = yPos + yDelta;
+  float angle = (nbPoint+1) * 0.02 * curvature;
+  float cos = cos(angle);
+  float sin = sin(angle);
+  float tmp = xDelta;
+  float xDelta = cos * xDelta - sin * yDelta;
+  float yDelta = sin * tmp + cos * yDelta;
+  *xOutput = xCentre + xDelta;
+  *yOutput = yCentre + yDelta;
+  *orientationOutput = orientation + angle;
+  *curvatureOutput = curvature;
+}
+```
+
+```
+void getStraightTrajectory(int nbPoint, float orientation, float xPos, float yPos, float* xOutput, float* yOutput, float* orientationOutput, float* curvatureOutput, bool* goingForwardOutput)
+{
+  float cos = cos(orientation);
+  float sin = sin(orientation);
+  float d = (nbPoint + 1) * 0.02;
+  *xOutput = xPos + d * cos;
+  *yOutput = yPos + d * sin;
+  *curvatureOutput = 0;
+  *orientationOutput = orientation;
 }
 ```
