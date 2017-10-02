@@ -4,7 +4,7 @@ This function is called for `nbPoint` from 0 to 4.
 
 `(xy)Clotho = trajectoire[pointDepart + vitesse.squaredRootVitesse * (i + 1)] - trajectoire[pointDepart]`
 
-```
+```C
 void compute(int nbPoint, float xClotho, float yClotho, double[] unitaryTrajectoryX, double[] unitaryTrajectoryY, int tentacleSpeed, float tentacleSquaredRootSpeed, float tentacleInitialCurvature, bool tentaclePositive, bool tentacleBack, bool tentacleStop, float xRobot, float yRobot, float orientationRobot, float curvatureRobot, bool goingForwardRobot, float* xOutput, float* yOutput, float* orientationOutput, float* curvatureOutput, bool* goingForwardOutput)
 {
   if(tentacleBack)
@@ -52,7 +52,7 @@ void compute(int nbPoint, float xClotho, float yClotho, double[] unitaryTrajecto
 }
 ```
 
-```
+```C
 void getCircleTrajectory(int nbPoint, float curvature, float orientation, float xPos, float yPos, float* xOutput, float* yOutput, float* orientationOutput, float* curvatureOutput)
 {
   float radius = 1000. / curvature;
@@ -73,7 +73,7 @@ void getCircleTrajectory(int nbPoint, float curvature, float orientation, float 
 }
 ```
 
-```
+```C
 void getStraightTrajectory(int nbPoint, float orientation, float xRobot, float yRobot, float* xOutput, float* yOutput, float* orientationOutput, float* curvatureOutput)
 {
   float cos = cos(orientation);
