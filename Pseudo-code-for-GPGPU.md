@@ -17,9 +17,9 @@ void compute(int nbPoint, float xClotho, float yClotho, double[] unitaryTrajecto
   if(tentacleSpeed == 0)
   {
     if(curvatureRobot == 0)
-      getStraightTrajectory(…);
+      getStraightTrajectory(nbPoint, orientation, yRobot, yRobot, xOutput, yOutput, orientationOutput, curvatureOutput);
     else
-      getCircleTrajectory(nbPoint, curvature, orientation, xPos, yPos, xOutput, yOutput, orientationOutput, curvatureOutput, goingForwardOutput);
+      getCircleTrajectory(nbPoint, curvature, orientation, xRobot, yRobot, xOutput, yOutput, orientationOutput, curvatureOutput);
   }
   else
   {
@@ -53,34 +53,34 @@ void compute(int nbPoint, float xClotho, float yClotho, double[] unitaryTrajecto
 ```
 
 ```
-void getCircleTrajectory(int nbPoint, float curvature, float orientation, float xPos, float yPos, float* xOutput, float* yOutput, float* orientationOutput, float* curvatureOutput, bool* goingForwardOutput)
+void getCircleTrajectory(int nbPoint, float curvature, float orientation, float xPos, float yPos, float* xOutput, float* yOutput, float* orientationOutput, float* curvatureOutput)
 {
   float radius = 1000. / curvature;
   float xDelta = cos(orientation + PI/2) * radius;
   float yDelta = sin(orientation + PI/2) * radius
-  float xCenter = xPos + xDelta;
-  float yCenter = yPos + yDelta;
+  float xCenter = xRobot + xDelta;
+  float yCenter = yRobot + yDelta;
   float angle = (nbPoint+1) * 0.02 * curvature;
   float cos = cos(angle);
   float sin = sin(angle);
   float tmp = xDelta;
   float xDelta = cos * xDelta - sin * yDelta;
   float yDelta = sin * tmp + cos * yDelta;
-  *xOutput = xCentre + xDelta;
-  *yOutput = yCentre + yDelta;
+  *xOutput = xCentre - xDelta;
+  *yOutput = yCentre - yDelta;
   *orientationOutput = orientation + angle;
   *curvatureOutput = curvature;
 }
 ```
 
 ```
-void getStraightTrajectory(int nbPoint, float orientation, float xPos, float yPos, float* xOutput, float* yOutput, float* orientationOutput, float* curvatureOutput, bool* goingForwardOutput)
+void getStraightTrajectory(int nbPoint, float orientation, float xRobot, float yRobot, float* xOutput, float* yOutput, float* orientationOutput, float* curvatureOutput)
 {
   float cos = cos(orientation);
   float sin = sin(orientation);
   float d = (nbPoint + 1) * 0.02;
-  *xOutput = xPos + d * cos;
-  *yOutput = yPos + d * sin;
+  *xOutput = xRobot + d * cos;
+  *yOutput = yRobot + d * sin;
   *curvatureOutput = 0;
   *orientationOutput = orientation;
 }
