@@ -12,10 +12,10 @@ The library is usable and well-documented.
 Find the fastest path and not the shortest path.
 
 ## v1.2
-On-the-fly replanning.
+Multi-threading for tentacles computations.
 
 ## v1.3
-Multi-threading for tentacles computations.
+On-the-fly replanning.
 
 ## v1.4
 New research mode :
