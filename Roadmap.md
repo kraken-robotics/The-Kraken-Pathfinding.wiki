@@ -5,28 +5,34 @@ Please note that this roadmap is only informative and isn't a promise. Depending
 
 Intermediary versions may be added if new ideas come up.
 
-## v1.0
+Previous versions:
+
+## v1.0 — Sencha (september 2017)
 The library is usable and well-documented.
 
-## v1.1
+## v1.1 — Gunpowder(september 2017)
 Find the fastest path and not the shortest path.
 
-## v1.2
+Current version:
+
+## v1.2 — English Breakfast (december 2017)
 Multi-threading for tentacles computations.
 
-## v1.3
-On-the-fly replanning.
+Planned versions:
 
-## v1.4
+## v1.3 — Darjeeling
 New research mode :
 - specifying an orientation at the arrival
 - adding the possibility to find a route for vehicles able to rotate on themselves
 
-## v1.5
+## v1.4 — Pu'er
+On-the-fly replanning.
+
+## v1.5 — Jasmine
 Post-process for path smoothing.
 
-## v1.6
+## v1.6 — Oolong
 Adding way points. Using way points could help the tentacles to focus the right path.
 
-## v1.7
+## v1.7 — Earl Grey
 Path recovery for replanning. Should make replanning faster.
