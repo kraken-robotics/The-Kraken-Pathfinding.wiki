@@ -7,15 +7,15 @@ Intermediary versions may be added if new ideas come up.
 
 Previous versions:
 
-## v1.0 — Sencha (september 2017)
+## v1.0 — Sencha (09/17)
 The library is usable and well-documented.
 
-## v1.1 — Gunpowder(september 2017)
+## v1.1 — Gunpowder (09/17)
 Find the fastest path and not the shortest path.
 
 Current version:
 
-## v1.2 — English Breakfast (december 2017)
+## v1.2 — English Breakfast (12/17)
 Multi-threading for tentacles computations.
 
 Planned versions:
