@@ -23,6 +23,7 @@ Planned versions:
 ## v1.3 — Darjeeling
 New research mode :
 - specifying an orientation at the arrival
+- fast Bézier computations
 - adding the possibility to find a route for vehicles able to rotate on themselves
 
 ## v1.4 — Pu'er
