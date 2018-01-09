@@ -13,7 +13,7 @@ The library is usable and well-documented.
 ## v1.1 — Gunpowder (09/17)
 Find the fastest path and not the shortest path.
 
-Current version:
+# Current version
 
 ## v1.2 — English Breakfast (12/17)
 Multi-threading for tentacles computations.
