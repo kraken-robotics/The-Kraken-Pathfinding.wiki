@@ -26,7 +26,7 @@ New research mode :
 - fast Bézier computations
 - adding the possibility to find a route for vehicles able to rotate on themselves
 
-## v1.4 — Pu'er
+## v1.4 — Rooibos
 On-the-fly replanning.
 
 ## v1.5 — Jasmine
