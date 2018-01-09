@@ -5,7 +5,7 @@ Please note that this roadmap is only informative and isn't a promise. Depending
 
 Intermediary versions may be added if new ideas come up.
 
-Previous versions:
+# Previous versions
 
 ## v1.0 — Sencha (09/17)
 The library is usable and well-documented.
@@ -18,7 +18,7 @@ Current version:
 ## v1.2 — English Breakfast (12/17)
 Multi-threading for tentacles computations.
 
-Planned versions:
+# Planned versions
 
 ## v1.3 — Darjeeling
 New research mode :
