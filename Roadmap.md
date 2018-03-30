@@ -24,7 +24,6 @@ Multi-threading for tentacles computations.
 New research mode :
 - specifying an orientation at the arrival
 - fast Bézier computations
-- adding the possibility to find a route for vehicles able to rotate on themselves
 
 ## v1.4 — Rooibos
 On-the-fly replanning.
@@ -37,3 +36,6 @@ Adding way points. Using way points could help the tentacles to focus the right 
 
 ## v1.7 — Earl Grey
 Path recovery for replanning. Should make replanning faster.
+
+# Potential future features
+- adding the possibility to find a route for vehicles able to rotate on themselves
