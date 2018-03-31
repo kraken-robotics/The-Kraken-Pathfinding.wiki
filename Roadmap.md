@@ -13,17 +13,17 @@ The library is usable and well-documented.
 ## v1.1 — Gunpowder (09/17)
 Find the fastest path and not the shortest path.
 
-# Current version
-
 ## v1.2 — English Breakfast (12/17)
 Multi-threading for tentacles computations.
 
-# Planned versions
+# Current version
 
 ## v1.3 — Darjeeling
 New research mode :
 - specifying an orientation at the arrival
 - fast Bézier computations
+
+# Planned versions
 
 ## v1.4 — Rooibos
 On-the-fly replanning.
