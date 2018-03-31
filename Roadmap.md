@@ -18,7 +18,7 @@ Multi-threading for tentacles computations.
 
 # Current version
 
-## v1.3 — Darjeeling
+## v1.3 — Darjeeling (03/18)
 New research mode :
 - specifying an orientation at the arrival
 - fast Bézier computations
