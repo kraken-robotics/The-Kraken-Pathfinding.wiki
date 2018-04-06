@@ -19,9 +19,10 @@ Multi-threading for tentacles computations.
 # Current version
 
 ## v1.3 — Darjeeling (03/18)
-New research mode :
+New research profiles :
 - specifying an orientation at the arrival
-- fast Bézier computations
+- specifying an orientation at the arrival and null curvature
+Allows customized research profiles.
 
 # Planned versions
 
