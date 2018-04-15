@@ -24,7 +24,7 @@ Allows customized research profiles.
 
 # Current version
 
-## v1.4 — Rooibos (04/18)
+## v1.4 — Earl Grey (04/18)
 On-the-fly replanning.
 
 # Planned versions
@@ -35,7 +35,7 @@ Post-process for path smoothing.
 ## v1.6 — Oolong
 Adding way points. Using way points could help the tentacles to focus the right path.
 
-## v1.7 — Earl Grey
+## v1.7 — Rooibos
 Path recovery for replanning. Should make replanning faster.
 
 # Potential future features
