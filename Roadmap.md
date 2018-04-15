@@ -16,18 +16,18 @@ Find the fastest path and not the shortest path.
 ## v1.2 — English Breakfast (12/17)
 Multi-threading for tentacles computations.
 
-# Current version
-
 ## v1.3 — Darjeeling (03/18)
 New research profiles :
 - specifying an orientation at the arrival
 - specifying an orientation at the arrival and null curvature
 Allows customized research profiles.
 
-# Planned versions
+# Current version
 
-## v1.4 — Rooibos
+## v1.4 — Rooibos (04/18)
 On-the-fly replanning.
+
+# Planned versions
 
 ## v1.5 — Jasmine
 Post-process for path smoothing.
