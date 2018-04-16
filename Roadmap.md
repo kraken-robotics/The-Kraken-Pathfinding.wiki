@@ -29,14 +29,13 @@ On-the-fly replanning.
 
 # Planned versions
 
-## v1.5 — Jasmine
-Post-process for path smoothing.
-
-## v1.6 — Oolong
-Adding way points. Using way points could help the tentacles to focus the right path.
-
-## v1.7 — Rooibos
+## v1.4.1
 Path recovery for replanning. Should make replanning faster.
+Custom physics engine
+
+## v1.5 — Oolong
+Post-process for path smoothing. (?)
+Adding way points. Using way points could help the tentacles to focus the right path. (?)
 
 # Potential future features
-- adding the possibility to find a route for vehicles able to rotate on themselves
+Adding the possibility to find a route for vehicles able to rotate on themselves
