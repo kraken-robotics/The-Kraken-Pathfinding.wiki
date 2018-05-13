@@ -29,11 +29,8 @@ On-the-fly replanning.
 
 # Planned versions
 
-## v1.4.1
-Path recovery for replanning. Should make replanning faster.
-Custom physics engine
-
 ## v1.5 — Oolong
+Path recovery for replanning. Should make replanning faster.
 Post-process for path smoothing. (?)
 Adding way points. Using way points could help the tentacles to focus the right path. (?)
 
