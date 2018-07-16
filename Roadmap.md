@@ -27,12 +27,8 @@ Allows customized research profiles.
 ## v1.4 — Earl Grey (04/18)
 On-the-fly replanning.
 
-# Planned versions
-
-## v1.5 — Oolong
-Path recovery for replanning. Should make replanning faster.
-Post-process for path smoothing. (?)
-Adding way points. Using way points could help the tentacles to focus the right path. (?)
-
 # Potential future features
-Adding the possibility to find a route for vehicles able to rotate on themselves
+- Adding the possibility to find a route for vehicles able to rotate on themselves
+- Path recovery for replanning. Should make replanning faster.
+- Post-process for path smoothing. (?)
+- Adding way points. Using way points could help the tentacles to focus the right path. (?)
