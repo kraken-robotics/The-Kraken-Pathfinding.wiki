@@ -3,7 +3,7 @@
 Here is the current roadmap of Kraken.
 Please note that this roadmap is only informative and isn't a promise. Depending on Kraken evolution, I may change the tasks priority or even give up some enhancements if their benefit-cost ratio isn't favourable after examination.
 
-Intermediary versions may be added if new ideas come up.
+You can find the previous versions in the [release page](https://github.com/PFGimenez/The-Kraken-Pathfinding/releases). Further information about the previous versions in the [changelog](https://github.com/PFGimenez/The-Kraken-Pathfinding/blob/master/CHANGELOG.md).
 
 # Previous versions
 
