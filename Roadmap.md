@@ -27,8 +27,20 @@ Allows customized research profiles.
 ## v1.4 — Earl Grey (04/18)
 On-the-fly replanning.
 
+# Planned versions
+
+## v2.0 – Matcha
+- API refactor
+- Asynchronous tentacles computation
+- More straight path when possible
+
+## v2.1 – Pu-erh
+- Bidirectional search
+
+## v2.2 – Oolong
+- Waypoints assistance
+
 # Potential future features
 - Adding the possibility to find a route for vehicles able to rotate on themselves
 - Path recovery for replanning. Should make replanning faster.
-- Post-process for path smoothing. (?)
-- Adding way points. Using way points could help the tentacles to focus the right path. (?)
+- Post-process for path smoothing.
