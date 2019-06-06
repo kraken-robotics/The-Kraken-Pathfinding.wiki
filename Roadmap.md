@@ -33,14 +33,14 @@ On-the-fly replanning.
 - API refactor
 - Asynchronous tentacles computation
 - More straight path when possible
+- QuadTree for D*lite
+- Possibility to find a route for vehicles able to rotate on themselves
 
-## v2.1 – Pu-erh
+## v2.1 – Oolong
 - Bidirectional search
 
-## v2.2 – Oolong
-- Waypoints assistance
+## v2.2 – Lady Grey
+- Highways assistance
 
 # Potential future features
-- Adding the possibility to find a route for vehicles able to rotate on themselves
 - Path recovery for replanning. Should make replanning faster.
-- Post-process for path smoothing.
