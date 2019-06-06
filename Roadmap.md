@@ -22,24 +22,24 @@ New research profiles :
 - specifying an orientation at the arrival and null curvature
 Allows customized research profiles.
 
-# Current version
-
 ## v1.4 — Earl Grey (04/18)
 On-the-fly replanning.
 
-# Planned versions
+# Current version
 
-## v2.0 – Matcha
+## v2.0 — Matcha
 - API refactor
 - Asynchronous tentacles computation
 - More straight path when possible
 - QuadTree for D*lite
 - Possibility to find a route for vehicles able to rotate on themselves
 
-## v2.1 – Oolong
+# Planned versions
+
+## v2.1 — Oolong
 - Bidirectional search
 
-## v2.2 – Lady Grey
+## v2.2 — Lady Grey
 - Highways assistance
 
 # Potential future features
